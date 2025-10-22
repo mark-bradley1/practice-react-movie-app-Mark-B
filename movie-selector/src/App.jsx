@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import './App.css'
-// import Spinner from './components/Spinner';
-// import Loading from './components/Loading';
+import Spinner from './components/Spinner';
+import Loading from './components/Loading';
 import movieData from './components/MovieSelector';
 import Button from './components/Button';
 import ErrorPage                                     from './components/ErrorPage';
